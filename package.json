@@ -1,0 +1,28 @@
+{
+  "name": "decodebrain",
+  "private": true,
+  "type": "module",
+  "description": "Local-first DecodeBrain curriculum tracker.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/*.test.ts\"",
+    "test:tz": "for z in UTC Asia/Kolkata America/Los_Angeles Pacific/Auckland; do echo \"== TZ=$z\"; TZ=$z npm test --silent || exit 1; done",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.4.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
